@@ -30,7 +30,7 @@ export const cv = {
   website: "https://rokajdnik.com",
   github: "https://github.com/ajdnik",
   summary:
-    "Director of Software Engineering with over 15 years of experience building scalable software and leading engineering teams. At Plume Design, leads 7 direct reports and a 9-member API team. Architected zero-downtime cloud migrations of over 10 million customers and consolidated 1,500 APIs into fewer than 400. Three-time startup CTO and co-founder who helped secure over $3 million in funding. Co-inventor on four patent applications, with experience in distributed systems, API design and computer vision.",
+    "Director of Software Engineering with over 15 years of experience building scalable software and leading engineering teams. At Plume Design, leads 7 direct reports and a 9-member API team. Architected zero-downtime cloud migrations of over 22 million customers and consolidated 1,500 APIs into fewer than 400. Three-time startup CTO and co-founder who helped secure over $3 million in funding. Co-inventor on four patent applications, with experience in distributed systems, API design and computer vision.",
 
   /** @type {Experience[]} */
   experience: [
@@ -43,7 +43,7 @@ export const cv = {
         "Leading engineering teams at a telecommunications company focused on smart home and WiFi solutions, with 7 direct reports and a 9-member API team.",
       achievementsLabel: "Across all roles at Plume (Sep 2020 - Present):",
       achievements: [
-        "Architected, led and executed large-scale live customer migrations between production clouds with zero downtime, moving over 10 million customers.",
+        "Architected, led and executed large-scale live customer migrations between production clouds with zero downtime, moving over 22 million customers.",
         "Modernized Plume's APIs, reducing 1,500 APIs to fewer than 400 and making interfaces more concise across engineering teams.",
         "Standardized authentication/authorization, deprecation policy and API design guidelines.",
         "Built a documentation portal used by 500 ISPs worldwide.",
